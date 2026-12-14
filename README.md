@@ -9,6 +9,7 @@ Slides and full source list from my talk at **[CloudBrew 2026](https://www.cloud
 ## Contents
 
 - **[Public Handout (PDF)](./slides/The-Sovereign-Cloud-Reality-Gap-Public-Handout.pdf)** — Complete 40-slide deck (including reference slides and the 4-page sources appendix, with all external links clickable).
+- **[Comparison Workbook (Excel)](./data/Sovereign_Cloud_Comparison.xlsx)** — Full 16-tab workbook containing all six provider catalogues (AWS, Azure, Google Cloud, STACKIT, OVHcloud, IONOS), the 52-capability comparison matrix, weighted scorecard, footprint & resilience, certifications, and the reference architecture cost comparison (on-demand + 1-year and 3-year reservation scenarios).
 - **[Sources & References (`SOURCES.md`)](./SOURCES.md)** — All 93 numbered citations from the talk organized by section with clickable public URLs.
 
 ## What the Talk Covers
@@ -19,9 +20,13 @@ Slides and full source list from my talk at **[CloudBrew 2026](https://www.cloud
 4. **The Reality Gap (six-provider comparison):** Service-by-service comparison of **AWS, Azure, and Google Cloud** against **STACKIT, OVHcloud, and IONOS** across footprint, IaaS, PaaS, SaaS, Data & Analytics (Microsoft Fabric), Identity, and Certifications (BSI C5, ISO 27001, SOC, PCI DSS, TISAX, SecNumCloud 3.2, EC SEAL-2).
 5. **Cost & trade-offs:** Reference architecture pricing across all six providers (on-demand plus 1-year and 3-year reservations), the Sovereignty Trilemma, and a practical architecture decision guide.
 
-## Underlying Comparison Workbook
+## Comparison Workbook Structure
 
-The **Sovereign Cloud Comparison** workbook (six provider catalogues, 52-capability matrix, weighted scorecard, certifications, and cost model with 1-yr/3-yr reservation scenarios) is available upon request — just send me a quick email at **[info@christianglaeser.de](mailto:info@christianglaeser.de)**.
+[`data/Sovereign_Cloud_Comparison.xlsx`](./data/Sovereign_Cloud_Comparison.xlsx) includes 16 tabs:
+
+- `README` · `Concentration & Outages` · `EU-US Transfers`
+- Provider catalogues: `AWS` · `Azure` · `Google Cloud` · `STACKIT` · `OVHcloud` · `IONOS`
+- Synthesis: `Comparison Matrix` · `Scorecard` · `Footprint & Resilience` · `Certifications` · `Cost Comparison` · `Strategic Impact` · `Sources`
 
 ## Connect & Feedback
 

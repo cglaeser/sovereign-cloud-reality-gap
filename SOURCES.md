@@ -2,7 +2,7 @@
 
 Complete reference list for **The Sovereign Cloud Reality Gap: What Europe’s Clouds Still Don’t Match** (CloudBrew 2026, Mechelen, Belgium · December 11, 2026).
 
-Numbers match the appendix slides (Slides 37–40) in the [Public Handout PDF](./slides/The-Sovereign-Cloud-Reality-Gap-Public-Handout.pdf). All 92 external references below are publicly accessible; reference `[79]` refers to the author’s underlying comparison workbook, which is available upon request via [info@christianglaeser.de](mailto:info@christianglaeser.de).
+Numbers match the appendix slides (Slides 37–40) in the [Public Handout PDF](./slides/The-Sovereign-Cloud-Reality-Gap-Public-Handout.pdf). Reference `[79]` links directly to the [Comparison Workbook (`.xlsx`)](./data/Sovereign_Cloud_Comparison.xlsx) in this repository.
 
 ## Outages & concentration (Slides 4–7)
 
@@ -99,7 +99,7 @@ Numbers match the appendix slides (Slides 37–40) in the [Public Handout PDF](.
 
 ## Cost, synthesis & strategic impact (Slides 27–35)
 
-79. **Workbook – Cost Comparison sheet** *(underlying comparison workbook — available upon request via [email](mailto:info@christianglaeser.de))*
+79. [Workbook – Cost Comparison sheet (`data/Sovereign_Cloud_Comparison.xlsx`)](./data/Sovereign_Cloud_Comparison.xlsx)
 80. [AWS – Savings Plans](https://aws.amazon.com/savingsplans/)
 81. [ECB – USD/EUR reference rate](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html)
 82. [Brewer – CAP twelve years later (InfoQ)](https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed)
